@@ -29,7 +29,7 @@
       BAI_TAP:   "https://docs.google.com/document/d/14t1UXKMotSdlFwYz-XoCahMF3HaC199n/edit?usp=sharing&ouid=115356530274911342714&rtpof=true&sd=true",
       TIEU_LUAN:           "https://docs.google.com/spreadsheets/d/160G9wkrg2RBxFzN0dqbihHGCFseCFJTr/edit?usp=sharing&ouid=115356530274911342714&rtpof=true&sd=true",
       DU_LIEU_THUC_HANH:   "https://drive.google.com/drive/folders/1mTv3jMl72pLaIuEQvBQh1EdeL2jJZrFB?usp=sharing",
-      NOP_BAI:             "https://drive.google.com/drive/folders/1BRN_DuOn6LnwrZYeJM4ETelyz0fpAZTu?usp=sharing",
+      NOP_BAI:             "https://drive.google.com/drive/folders/1QqJGat7OCY3IWBiXJbrmrt-i5ZY83qLS?usp=sharing",
 
       // Nhóm 3
       KIEM_TRA:             "#",
@@ -334,7 +334,7 @@
       to { transform: scale(1); opacity: 1; }
     }
     .modal-title { font-size: 14px; font-weight: 800; color: #026BEE; margin-bottom: 6px; letter-spacing: 0.4px; }
-    .modal-value { font-size: 20px; font-weight: 800; color: #020B1A; margin-bottom: 16px; word-break: break-all; }
+    .modal-value { font-size: 20px; font-weight: 800; color: #020B1A; margin-bottom: 16px; word-break: normal; overflow-wrap: break-word; }
     .modal-actions { display: flex; gap: 8px; justify-content: center; }
     .m-btn {
       padding: 8px 14px;
@@ -493,7 +493,7 @@
 <div class="modal-overlay" id="modal-pending" onclick="closeModal(event, 'pending')">
   <div class="modal-card" onclick="event.stopPropagation()">
     <div class="modal-title" id="pending-title">THÔNG BÁO</div>
-    <div class="modal-value" style="font-size: 15.5px; font-weight: 600;">Liên kết đang được cập nhật, vui lòng quay lại sau!</div>
+    <div class="modal-value" style="font-size: 15.5px; font-weight: 600;">Liên kết đang được cập nhật.<br>Vui lòng quay lại sau!</div>
     <div class="modal-actions">
       <button class="m-btn m-primary" onclick="document.getElementById('modal-pending').classList.remove('active')">Đã hiểu</button>
     </div>
